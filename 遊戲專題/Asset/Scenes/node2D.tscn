@@ -36,6 +36,9 @@ default_font_size = 35
 [sub_resource type="Theme" id="Theme_xrivr"]
 default_font_size = 50
 
+[sub_resource type="Theme" id="Theme_bh4qi"]
+default_font_size = 30
+
 [node name="Node2D" type="Node2D" unique_id=18712767]
 
 [node name="腳本" type="Node" parent="." unique_id=1596245447]
@@ -46,8 +49,6 @@ unique_name_in_owner = true
 position = Vector2(550, 28)
 tile_map_data = PackedByteArray("AAAEAAAAAAAAAAEAAAAEAAEAAAAAAAEAAAAEAAIAAAAAAAEAAAAEAAUAAAAAAAEAAAAEAAYAAAAAAAEAAAAEAAcAAAAAAAEAAAAFAAAAAAAAAAEAAAAFAAEAAAAAAAEAAAAFAAIAAAAAAAEAAAAFAAMAAAAAAAEAAAAFAAQAAAAAAAEAAAAFAAUAAAAAAAEAAAAFAAYAAAAAAAEAAAAFAAcAAAAAAAEAAAAGAAAAAAAAAAEAAAAGAAEAAAAAAAEAAAAGAAIAAAAAAAEAAAAGAAMAAAAAAAEAAAAGAAQAAAAAAAEAAAAGAAUAAAAAAAEAAAAGAAYAAAAAAAEAAAAGAAcAAAAAAAEAAAAHAAAAAAAAAAEAAAAHAAEAAAAAAAEAAAAHAAIAAAAAAAEAAAAHAAUAAAAAAAEAAAAHAAYAAAAAAAEAAAAHAAcAAAAAAAEAAAAAAAAAAAAAAAEAAAAAAAEAAAAAAAEAAAAAAAIAAAAAAAEAAAAAAAMAAAAAAAEAAAAAAAQAAAAAAAEAAAAAAAUAAAAAAAEAAAAAAAYAAAAAAAEAAAAAAAcAAAAAAAEAAAABAAAAAAAAAAEAAAABAAEAAAAAAAEAAAABAAIAAAAAAAEAAAABAAMAAAAAAAEAAAABAAQAAAAAAAEAAAABAAUAAAAAAAEAAAABAAYAAAAAAAEAAAABAAcAAAAAAAEAAAACAAAAAAAAAAEAAAACAAEAAAAAAAEAAAACAAIAAAAAAAEAAAACAAMAAAAAAAEAAAACAAQAAAAAAAEAAAACAAUAAAAAAAEAAAACAAYAAAAAAAEAAAACAAcAAAAAAAEAAAADAAAAAAAAAAEAAAADAAEAAAAAAAEAAAADAAIAAAAAAAEAAAADAAUAAAAAAAEAAAADAAYAAAAAAAEAAAADAAcAAAAAAAEAAAAHAAMAAAAAAAEAAAAHAAQAAAAAAAEAAAADAAMAAAACAAAAAAAEAAMAAAACAAAAAFADAAQAAAACAAAAAGAEAAQAAAACAAAAADAAAAgAAAACAAEAAFABAAgAAAACAAEAAFACAAgAAAACAAEAAFADAAgAAAACAAEAAFAEAAgAAAACAAEAAFAFAAgAAAACAAEAAFAGAAgAAAACAAEAAFAHAAgAAAACAAEAAFAIAAcAAAACAAEAAAAIAAYAAAACAAEAAAAIAAUAAAACAAEAAAAIAAQAAAACAAEAAAAIAAMAAAACAAEAAAAIAAIAAAACAAEAAAAIAAEAAAACAAEAAAAIAAAAAAACAAEAAAAHAP//AAACAAEAAGAGAP//AAACAAEAAGAFAP//AAACAAEAAGAEAP//AAACAAEAAGADAP//AAACAAEAAGACAP//AAACAAEAAGABAP//AAACAAEAAGAAAP//AAACAAEAAGD//wAAAAACAAEAADD//wEAAAACAAEAADD//wIAAAACAAEAADD//wMAAAACAAEAADD//wQAAAACAAEAADD//wUAAAACAAEAADD//wYAAAACAAEAADD//wcAAAACAAEAADAIAAgAAAADAAAAAAAIAP//AAADAAAAAGD/////AAADAAAAADD//wgAAAADAAAAAFA=")
 tile_set = SubResource("TileSet_xrivr")
-
-[node name="背景板" type="Sprite2D" parent="." unique_id=494133795]
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=2013977166]
 
@@ -141,12 +142,12 @@ size_flags_vertical = 3
 [node name="科技升級按鈕" type="Button" parent="CanvasLayer/UI/左側資訊欄/HBoxContainer" unique_id=252190521]
 layout_mode = 2
 size_flags_horizontal = 3
-text = "軍事"
+text = "科技升級"
 
 [node name="軍事升級按鈕" type="Button" parent="CanvasLayer/UI/左側資訊欄/HBoxContainer" unique_id=445043788]
 layout_mode = 2
 size_flags_horizontal = 3
-text = "科技"
+text = "軍事升級"
 
 [node name="文字資訊" type="Label" parent="CanvasLayer/UI/左側資訊欄" unique_id=1294751666]
 layout_mode = 2
@@ -195,9 +196,272 @@ text = "待命
 "
 
 [node name="關閉" type="Button" parent="CanvasLayer/UI" unique_id=183060146]
+unique_name_in_owner = true
 layout_mode = 0
-offset_right = 8.0
-offset_bottom = 8.0
+offset_left = 1628.0
+offset_top = 930.0
+offset_right = 1696.0
+offset_bottom = 971.0
+theme_override_font_sizes/font_size = 30
+text = "關閉"
+
+[node name="選單背景" type="ColorRect" parent="CanvasLayer/UI" unique_id=2111562531]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(800, 800)
+layout_mode = 0
+offset_left = 537.0
+offset_top = 5.0
+offset_right = 1593.0
+offset_bottom = 1068.0
+theme = SubResource("Theme_bh4qi")
+color = Color(0.17785347, 0.17785347, 0.17785347, 1)
+
+[node name="科技" type="GridContainer" parent="CanvasLayer/UI/選單背景" unique_id=1714373980]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+columns = 3
+
+[node name="城牆" type="Button" parent="CanvasLayer/UI/選單背景/科技" unique_id=1269154665]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+text = "城牆"
+
+[node name="Label" type="Label" parent="CanvasLayer/UI/選單背景/科技" unique_id=927577336]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+text = "建造城牆以為基地增加___血量"
+autowrap_mode = 3
+
+[node name="Label2" type="Label" parent="CanvasLayer/UI/選單背景/科技" unique_id=1779617876]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+autowrap_mode = 3
+
+[node name="Button2" type="Button" parent="CanvasLayer/UI/選單背景/科技" unique_id=169395118]
+layout_mode = 2
+text = "瞭望台"
+
+[node name="Label3" type="Label" parent="CanvasLayer/UI/選單背景/科技" unique_id=1713276802]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+text = "搭建瞭望台以在每一回合顯示下一回合敵人會出現的方位"
+autowrap_mode = 3
+
+[node name="Label4" type="Label" parent="CanvasLayer/UI/選單背景/科技" unique_id=43131691]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+autowrap_mode = 3
+
+[node name="Button3" type="Button" parent="CanvasLayer/UI/選單背景/科技" unique_id=1448909632]
+layout_mode = 2
+text = "肥料"
+
+[node name="Label5" type="Label" parent="CanvasLayer/UI/選單背景/科技" unique_id=227555279]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+text = "施灑肥料以提升農作產值"
+autowrap_mode = 3
+
+[node name="Label6" type="Label" parent="CanvasLayer/UI/選單背景/科技" unique_id=1650833159]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+autowrap_mode = 3
+
+[node name="Button4" type="Button" parent="CanvasLayer/UI/選單背景/科技" unique_id=1038830537]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+text = "增加農田數"
+
+[node name="Label8" type="Label" parent="CanvasLayer/UI/選單背景/科技" unique_id=1148490412]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+text = "增加農田的數量以提升產值"
+autowrap_mode = 3
+
+[node name="Label7" type="Label" parent="CanvasLayer/UI/選單背景/科技" unique_id=1670646087]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+autowrap_mode = 3
+
+[node name="Button5" type="Button" parent="CanvasLayer/UI/選單背景/科技" unique_id=969091427]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+text = "水圳"
+
+[node name="Label9" type="Label" parent="CanvasLayer/UI/選單背景/科技" unique_id=1922164695]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+text = "建設水圳以提升農作產值"
+autowrap_mode = 3
+
+[node name="Label10" type="Label" parent="CanvasLayer/UI/選單背景/科技" unique_id=184996503]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+autowrap_mode = 3
+
+[node name="Button6" type="Button" parent="CanvasLayer/UI/選單背景/科技" unique_id=1271012984]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+text = "軍營"
+
+[node name="Label11" type="Label" parent="CanvasLayer/UI/選單背景/科技" unique_id=2088094267]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+text = "每回合固定增強士兵的X"
+autowrap_mode = 3
+
+[node name="Label12" type="Label" parent="CanvasLayer/UI/選單背景/科技" unique_id=66471370]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+autowrap_mode = 3
+
+[node name="軍事" type="GridContainer" parent="CanvasLayer/UI/選單背景" unique_id=2093869233]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+columns = 3
+
+[node name="長槍兵" type="Button" parent="CanvasLayer/UI/選單背景/軍事" unique_id=1214406199]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+text = "長槍兵"
+
+[node name="Label" type="Label" parent="CanvasLayer/UI/選單背景/軍事" unique_id=1480081846]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+text = "雇用一個長槍兵
+長槍兵屬性:"
+autowrap_mode = 3
+
+[node name="Label2" type="Label" parent="CanvasLayer/UI/選單背景/軍事" unique_id=923891595]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+autowrap_mode = 3
+
+[node name="Button2" type="Button" parent="CanvasLayer/UI/選單背景/軍事" unique_id=59398186]
+layout_mode = 2
+text = "騎兵"
+
+[node name="Label3" type="Label" parent="CanvasLayer/UI/選單背景/軍事" unique_id=1899500108]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+text = "雇用一個騎兵
+騎兵屬性:"
+autowrap_mode = 3
+
+[node name="Label4" type="Label" parent="CanvasLayer/UI/選單背景/軍事" unique_id=582295627]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+autowrap_mode = 3
+
+[node name="Button3" type="Button" parent="CanvasLayer/UI/選單背景/軍事" unique_id=728351940]
+layout_mode = 2
+text = "弓箭手"
+
+[node name="Label5" type="Label" parent="CanvasLayer/UI/選單背景/軍事" unique_id=1973922291]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+text = "雇用一個弓箭手
+弓箭手屬性:"
+autowrap_mode = 3
+
+[node name="Label6" type="Label" parent="CanvasLayer/UI/選單背景/軍事" unique_id=50548945]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+autowrap_mode = 3
+
+[node name="Button4" type="Button" parent="CanvasLayer/UI/選單背景/軍事" unique_id=1219493347]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+text = "升級防具"
+
+[node name="Label8" type="Label" parent="CanvasLayer/UI/選單背景/軍事" unique_id=395897913]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+text = "升級防具以增加士兵___血量"
+autowrap_mode = 3
+
+[node name="Label7" type="Label" parent="CanvasLayer/UI/選單背景/軍事" unique_id=611338707]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+autowrap_mode = 3
+
+[node name="Button5" type="Button" parent="CanvasLayer/UI/選單背景/軍事" unique_id=1621827750]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+text = "升級武器"
+
+[node name="Label9" type="Label" parent="CanvasLayer/UI/選單背景/軍事" unique_id=464958723]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+text = "升級武器以增加士兵___攻擊力"
+autowrap_mode = 3
+
+[node name="Label10" type="Label" parent="CanvasLayer/UI/選單背景/軍事" unique_id=1560057375]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+autowrap_mode = 3
+
+[node name="Button6" type="Button" parent="CanvasLayer/UI/選單背景/軍事" unique_id=287764182]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+text = "升級回復"
+
+[node name="Label11" type="Label" parent="CanvasLayer/UI/選單背景/軍事" unique_id=481069067]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+text = "升級回復以提升___每回合回復量"
+autowrap_mode = 3
+
+[node name="Label12" type="Label" parent="CanvasLayer/UI/選單背景/軍事" unique_id=712445303]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+autowrap_mode = 3
 
 [connection signal="pressed" from="CanvasLayer/UI/開始按鈕" to="腳本" method="_on_開始按鈕_pressed"]
+[connection signal="pressed" from="CanvasLayer/UI/左側資訊欄/HBoxContainer/科技升級按鈕" to="腳本" method="_on_科技升級按鈕_pressed"]
+[connection signal="pressed" from="CanvasLayer/UI/左側資訊欄/HBoxContainer/軍事升級按鈕" to="腳本" method="_on_軍事升級按鈕_pressed"]
 [connection signal="pressed" from="CanvasLayer/UI/左側資訊欄/下一回合按鈕" to="腳本" method="_on_下一回合按鈕_pressed"]
+[connection signal="pressed" from="CanvasLayer/UI/關閉" to="腳本" method="_on_關閉_pressed"]

@@ -218,7 +218,6 @@ color = Color(0.17785347, 0.17785347, 0.17785347, 1)
 
 [node name="科技" type="GridContainer" parent="CanvasLayer/UI/選單背景" unique_id=1714373980]
 unique_name_in_owner = true
-visible = false
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -231,7 +230,8 @@ columns = 3
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
-text = "城牆"
+text = "城牆
+$100"
 
 [node name="Label" type="Label" parent="CanvasLayer/UI/選單背景/科技" unique_id=927577336]
 layout_mode = 2
@@ -246,9 +246,10 @@ size_flags_horizontal = 3
 size_flags_vertical = 3
 autowrap_mode = 3
 
-[node name="Button2" type="Button" parent="CanvasLayer/UI/選單背景/科技" unique_id=169395118]
+[node name="瞭望塔" type="Button" parent="CanvasLayer/UI/選單背景/科技" unique_id=169395118]
 layout_mode = 2
-text = "瞭望台"
+text = "瞭望台
+$"
 
 [node name="Label3" type="Label" parent="CanvasLayer/UI/選單背景/科技" unique_id=1713276802]
 layout_mode = 2
@@ -263,9 +264,10 @@ size_flags_horizontal = 3
 size_flags_vertical = 3
 autowrap_mode = 3
 
-[node name="Button3" type="Button" parent="CanvasLayer/UI/選單背景/科技" unique_id=1448909632]
+[node name="肥料" type="Button" parent="CanvasLayer/UI/選單背景/科技" unique_id=1448909632]
 layout_mode = 2
-text = "肥料"
+text = "肥料
+$100"
 
 [node name="Label5" type="Label" parent="CanvasLayer/UI/選單背景/科技" unique_id=227555279]
 layout_mode = 2
@@ -280,11 +282,12 @@ size_flags_horizontal = 3
 size_flags_vertical = 3
 autowrap_mode = 3
 
-[node name="Button4" type="Button" parent="CanvasLayer/UI/選單背景/科技" unique_id=1038830537]
+[node name="增加農田數" type="Button" parent="CanvasLayer/UI/選單背景/科技" unique_id=1038830537]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
-text = "增加農田數"
+text = "增加農田數
+$"
 
 [node name="Label8" type="Label" parent="CanvasLayer/UI/選單背景/科技" unique_id=1148490412]
 layout_mode = 2
@@ -299,11 +302,12 @@ size_flags_horizontal = 3
 size_flags_vertical = 3
 autowrap_mode = 3
 
-[node name="Button5" type="Button" parent="CanvasLayer/UI/選單背景/科技" unique_id=969091427]
+[node name="水圳" type="Button" parent="CanvasLayer/UI/選單背景/科技" unique_id=969091427]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
-text = "水圳"
+text = "水圳
+$"
 
 [node name="Label9" type="Label" parent="CanvasLayer/UI/選單背景/科技" unique_id=1922164695]
 layout_mode = 2
@@ -318,11 +322,12 @@ size_flags_horizontal = 3
 size_flags_vertical = 3
 autowrap_mode = 3
 
-[node name="Button6" type="Button" parent="CanvasLayer/UI/選單背景/科技" unique_id=1271012984]
+[node name="軍營" type="Button" parent="CanvasLayer/UI/選單背景/科技" unique_id=1271012984]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
-text = "軍營"
+text = "軍營
+$"
 
 [node name="Label11" type="Label" parent="CanvasLayer/UI/選單背景/科技" unique_id=2088094267]
 layout_mode = 2
@@ -339,6 +344,7 @@ autowrap_mode = 3
 
 [node name="軍事" type="GridContainer" parent="CanvasLayer/UI/選單背景" unique_id=2093869233]
 unique_name_in_owner = true
+visible = false
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -351,7 +357,8 @@ columns = 3
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
-text = "長槍兵"
+text = "長槍兵
+$100"
 
 [node name="Label" type="Label" parent="CanvasLayer/UI/選單背景/軍事" unique_id=1480081846]
 layout_mode = 2
@@ -367,9 +374,10 @@ size_flags_horizontal = 3
 size_flags_vertical = 3
 autowrap_mode = 3
 
-[node name="Button2" type="Button" parent="CanvasLayer/UI/選單背景/軍事" unique_id=59398186]
+[node name="騎兵" type="Button" parent="CanvasLayer/UI/選單背景/軍事" unique_id=59398186]
 layout_mode = 2
-text = "騎兵"
+text = "騎兵
+$100"
 
 [node name="Label3" type="Label" parent="CanvasLayer/UI/選單背景/軍事" unique_id=1899500108]
 layout_mode = 2
@@ -385,9 +393,10 @@ size_flags_horizontal = 3
 size_flags_vertical = 3
 autowrap_mode = 3
 
-[node name="Button3" type="Button" parent="CanvasLayer/UI/選單背景/軍事" unique_id=728351940]
+[node name="弓箭手" type="Button" parent="CanvasLayer/UI/選單背景/軍事" unique_id=728351940]
 layout_mode = 2
-text = "弓箭手"
+text = "弓箭手
+$100"
 
 [node name="Label5" type="Label" parent="CanvasLayer/UI/選單背景/軍事" unique_id=1973922291]
 layout_mode = 2
@@ -403,11 +412,12 @@ size_flags_horizontal = 3
 size_flags_vertical = 3
 autowrap_mode = 3
 
-[node name="Button4" type="Button" parent="CanvasLayer/UI/選單背景/軍事" unique_id=1219493347]
+[node name="升級防具" type="Button" parent="CanvasLayer/UI/選單背景/軍事" unique_id=1219493347]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
-text = "升級防具"
+text = "升級防具
+$100"
 
 [node name="Label8" type="Label" parent="CanvasLayer/UI/選單背景/軍事" unique_id=395897913]
 layout_mode = 2
@@ -422,11 +432,12 @@ size_flags_horizontal = 3
 size_flags_vertical = 3
 autowrap_mode = 3
 
-[node name="Button5" type="Button" parent="CanvasLayer/UI/選單背景/軍事" unique_id=1621827750]
+[node name="升級武器" type="Button" parent="CanvasLayer/UI/選單背景/軍事" unique_id=1621827750]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
-text = "升級武器"
+text = "升級武器
+$100"
 
 [node name="Label9" type="Label" parent="CanvasLayer/UI/選單背景/軍事" unique_id=464958723]
 layout_mode = 2
@@ -441,11 +452,12 @@ size_flags_horizontal = 3
 size_flags_vertical = 3
 autowrap_mode = 3
 
-[node name="Button6" type="Button" parent="CanvasLayer/UI/選單背景/軍事" unique_id=287764182]
+[node name="升級回復" type="Button" parent="CanvasLayer/UI/選單背景/軍事" unique_id=287764182]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
-text = "升級回復"
+text = "升級回復
+$100"
 
 [node name="Label11" type="Label" parent="CanvasLayer/UI/選單背景/軍事" unique_id=481069067]
 layout_mode = 2
@@ -465,3 +477,4 @@ autowrap_mode = 3
 [connection signal="pressed" from="CanvasLayer/UI/左側資訊欄/HBoxContainer/軍事升級按鈕" to="腳本" method="_on_軍事升級按鈕_pressed"]
 [connection signal="pressed" from="CanvasLayer/UI/左側資訊欄/下一回合按鈕" to="腳本" method="_on_下一回合按鈕_pressed"]
 [connection signal="pressed" from="CanvasLayer/UI/關閉" to="腳本" method="_on_關閉_pressed"]
+[connection signal="pressed" from="CanvasLayer/UI/選單背景/科技/肥料" to="腳本" method="_on_肥料_pressed"]

@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://djrard2eufan2" path="res://Asset/Scenes/node.gd" id="1_l8hfd"]
 [ext_resource type="Texture2D" uid="uid://wu6mmobijjx7" path="res://Asset/Picture/網格.svg" id="1_nvcox"]
-[ext_resource type="FontFile" uid="uid://biov3yh48lyl8" path="res://Asset/fonts/BoutiqueBitmap9x9_1.93/BoutiqueBitmap9x9HK_1.93.ttf" id="3_pqlq5"]
+[ext_resource type="FontFile" uid="uid://dav5hqmtlxv4m" path="res://Asset/fonts/BoutiqueBitmap9x9_1.93/BoutiqueBitmap9x9HK_1.93.ttf" id="3_pqlq5"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_l8hfd"]
 texture = ExtResource("1_nvcox")
@@ -241,7 +241,7 @@ size_flags_vertical = 3
 text = "建造城牆以為基地增加___血量"
 autowrap_mode = 3
 
-[node name="Label2" type="Label" parent="CanvasLayer/UI/選單背景/科技" unique_id=1779617876]
+[node name="城牆等級" type="Label" parent="CanvasLayer/UI/選單背景/科技" unique_id=1779617876]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
@@ -260,7 +260,7 @@ size_flags_vertical = 3
 text = "搭建瞭望台以在每一回合顯示下一回合敵人會出現的方位"
 autowrap_mode = 3
 
-[node name="Label4" type="Label" parent="CanvasLayer/UI/選單背景/科技" unique_id=43131691]
+[node name="瞭望塔等級" type="Label" parent="CanvasLayer/UI/選單背景/科技" unique_id=43131691]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3

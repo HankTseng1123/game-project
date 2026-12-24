@@ -43,7 +43,7 @@ default_font_size = 30
 
 [node name="腳本" type="Node" parent="." unique_id=1596245447 node_paths=PackedStringArray("target_buttons")]
 script = ExtResource("1_l8hfd")
-target_buttons = [NodePath("../CanvasLayer/UI/選單背景/科技/城牆"), NodePath("../CanvasLayer/UI/選單背景/科技/瞭望塔"), NodePath("../CanvasLayer/UI/選單背景/科技/肥料"), NodePath("../CanvasLayer/UI/選單背景/科技/增加農田數"), NodePath("../CanvasLayer/UI/選單背景/科技/水圳"), NodePath("../CanvasLayer/UI/選單背景/科技/軍營"), NodePath("../CanvasLayer/UI/選單背景/軍事/長槍兵"), NodePath("../CanvasLayer/UI/選單背景/軍事/騎兵"), NodePath("../CanvasLayer/UI/選單背景/軍事/弓箭手"), NodePath("../CanvasLayer/UI/選單背景/軍事/升級防具"), NodePath("../CanvasLayer/UI/選單背景/軍事/升級武器"), NodePath("../CanvasLayer/UI/選單背景/軍事/升級回復")]
+target_buttons = [NodePath("../CanvasLayer/UI/選單背景/科技/城牆"), NodePath("../CanvasLayer/UI/選單背景/科技/瞭望塔"), NodePath("../CanvasLayer/UI/選單背景/科技/肥料"), NodePath("../CanvasLayer/UI/選單背景/科技/增加農田數"), NodePath("../CanvasLayer/UI/選單背景/科技/水圳"), NodePath("../CanvasLayer/UI/選單背景/科技/軍營"), NodePath("../CanvasLayer/UI/選單背景/軍事/升級防具"), NodePath("../CanvasLayer/UI/選單背景/軍事/升級武器"), NodePath("../CanvasLayer/UI/選單背景/軍事/升級回復")]
 
 [node name="網格" type="TileMapLayer" parent="." unique_id=1549592075]
 unique_name_in_owner = true
@@ -131,6 +131,7 @@ size_flags_vertical = 3
 text = "新聞"
 
 [node name="新聞內容" type="Label" parent="CanvasLayer/UI/左側資訊欄" unique_id=1370241043]
+unique_name_in_owner = true
 layout_mode = 2
 size_flags_vertical = 3
 size_flags_stretch_ratio = 5.0
@@ -526,4 +527,8 @@ autowrap_mode = 3
 [connection signal="pressed" from="CanvasLayer/UI/左側資訊欄/HBoxContainer/軍事升級按鈕" to="腳本" method="_on_軍事升級按鈕_pressed"]
 [connection signal="pressed" from="CanvasLayer/UI/左側資訊欄/下一回合按鈕" to="腳本" method="_on_下一回合按鈕_pressed"]
 [connection signal="pressed" from="CanvasLayer/UI/關閉" to="腳本" method="_on_關閉_pressed"]
+[connection signal="visibility_changed" from="CanvasLayer/UI/選單背景" to="腳本" method="_on_選單背景_visibility_changed"]
 [connection signal="pressed" from="CanvasLayer/UI/選單背景/科技/肥料" to="腳本" method="_on_肥料_pressed"]
+[connection signal="pressed" from="CanvasLayer/UI/選單背景/軍事/長槍兵" to="腳本" method="_on_長槍兵_pressed"]
+[connection signal="pressed" from="CanvasLayer/UI/選單背景/軍事/騎兵" to="腳本" method="_on_騎兵_pressed"]
+[connection signal="pressed" from="CanvasLayer/UI/選單背景/軍事/弓箭手" to="腳本" method="_on_弓箭手_pressed"]

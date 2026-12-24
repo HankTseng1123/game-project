@@ -166,7 +166,7 @@ custom_minimum_size = Vector2(0, 50)
 layout_mode = 2
 size_flags_vertical = 3
 size_flags_stretch_ratio = 2.0
-text = "下一回合"
+text = "結束回合"
 
 [node name="右側命令選單" type="VBoxContainer" parent="CanvasLayer/UI" unique_id=506559715]
 unique_name_in_owner = true
@@ -227,6 +227,7 @@ grow_vertical = 2
 columns = 3
 
 [node name="城牆" type="Button" parent="CanvasLayer/UI/選單背景/科技" unique_id=1269154665]
+unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
@@ -247,6 +248,7 @@ size_flags_vertical = 3
 autowrap_mode = 3
 
 [node name="瞭望塔" type="Button" parent="CanvasLayer/UI/選單背景/科技" unique_id=169395118]
+unique_name_in_owner = true
 layout_mode = 2
 text = "瞭望台
 $"
@@ -265,6 +267,7 @@ size_flags_vertical = 3
 autowrap_mode = 3
 
 [node name="肥料" type="Button" parent="CanvasLayer/UI/選單背景/科技" unique_id=1448909632]
+unique_name_in_owner = true
 layout_mode = 2
 text = "肥料
 $100"
@@ -283,6 +286,7 @@ size_flags_vertical = 3
 autowrap_mode = 3
 
 [node name="增加農田數" type="Button" parent="CanvasLayer/UI/選單背景/科技" unique_id=1038830537]
+unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
@@ -303,6 +307,7 @@ size_flags_vertical = 3
 autowrap_mode = 3
 
 [node name="水圳" type="Button" parent="CanvasLayer/UI/選單背景/科技" unique_id=969091427]
+unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
@@ -323,6 +328,7 @@ size_flags_vertical = 3
 autowrap_mode = 3
 
 [node name="軍營" type="Button" parent="CanvasLayer/UI/選單背景/科技" unique_id=1271012984]
+unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
@@ -354,6 +360,7 @@ grow_vertical = 2
 columns = 3
 
 [node name="長槍兵" type="Button" parent="CanvasLayer/UI/選單背景/軍事" unique_id=1214406199]
+unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
@@ -375,6 +382,7 @@ size_flags_vertical = 3
 autowrap_mode = 3
 
 [node name="騎兵" type="Button" parent="CanvasLayer/UI/選單背景/軍事" unique_id=59398186]
+unique_name_in_owner = true
 layout_mode = 2
 text = "騎兵
 $100"
@@ -394,6 +402,7 @@ size_flags_vertical = 3
 autowrap_mode = 3
 
 [node name="弓箭手" type="Button" parent="CanvasLayer/UI/選單背景/軍事" unique_id=728351940]
+unique_name_in_owner = true
 layout_mode = 2
 text = "弓箭手
 $100"
@@ -413,6 +422,7 @@ size_flags_vertical = 3
 autowrap_mode = 3
 
 [node name="升級防具" type="Button" parent="CanvasLayer/UI/選單背景/軍事" unique_id=1219493347]
+unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
@@ -433,6 +443,7 @@ size_flags_vertical = 3
 autowrap_mode = 3
 
 [node name="升級武器" type="Button" parent="CanvasLayer/UI/選單背景/軍事" unique_id=1621827750]
+unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
@@ -453,6 +464,7 @@ size_flags_vertical = 3
 autowrap_mode = 3
 
 [node name="升級回復" type="Button" parent="CanvasLayer/UI/選單背景/軍事" unique_id=287764182]
+unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3

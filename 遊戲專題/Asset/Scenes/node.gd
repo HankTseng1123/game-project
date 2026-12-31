@@ -25,6 +25,9 @@ var unit_list: Dictionary #所有單位
 var player_phase:bool = true
 var unit_serial_number:int= 0 #所有單位編號變數
 var all_enemy_serial_number:Array = [] #把unit_serial_number中是enemy的編號存進陣列
+var allow_buy_soldier:bool=false
+var chosen_soldier#選擇士兵的圖片
+var chosen_soldier_name:String
 
 func _ready() -> void:
 	%左側資訊欄.visible=false
@@ -107,6 +110,10 @@ func _on_軍事升級按鈕_pressed() -> void:
 func _on_關閉_pressed() -> void:
 	%選單背景.visible=false
 	%右側命令選單.visible=false
+	if allow_buy_soldier:
+		%左側資訊欄.visible=true
+		allow_buy_soldier=false
+	%關閉.visible=false
 	
 func _on_button_pressed(btn_name: String):
 	change(btn_name)
@@ -120,23 +127,47 @@ func change(A:String):
 
 
 func _on_長槍兵_pressed() -> void:
-	%選單背景.visible=false
-	%左側資訊欄.visible=false
+	if money>=soldier_price["長槍兵"]:
+		%選單背景.visible=false
+		%關閉.visible=true
+		%左側資訊欄.visible=false
+		allow_buy_soldier=true
+		chosen_soldier=spearman
+		chosen_soldier_name="長槍兵"
+
+func _on_騎兵_pressed() -> void:
+	if money>=soldier_price["騎兵"]:
+		%選單背景.visible=false
+		%關閉.visible=true
+		%左側資訊欄.visible=false
+		allow_buy_soldier=true
+		chosen_soldier=cavalry
+		chosen_soldier_name="騎兵"
+
+func _on_弓箭手_pressed() -> void:
+	if money>=soldier_price["弓箭手"]:
+		%選單背景.visible=false
+		%關閉.visible=true
+		%左側資訊欄.visible=false
+		allow_buy_soldier=true
+		chosen_soldier=archer
+		chosen_soldier_name="弓箭手"
 
 func _unhandled_input(event: InputEvent) -> void:
 	if event is InputEventMouseButton and event.pressed and event.button_index == MOUSE_BUTTON_LEFT:
-		var local_pos: Vector2 = %網格.get_local_mouse_position()
-		var map_coords: Vector2i =%網格.local_to_map(local_pos)
-		%新聞內容.text=str(map_coords)
-		generate_soldier(unit_serial_number,map_coords,monster)
+		if allow_buy_soldier:
+			var local_pos: Vector2 = %網格.get_local_mouse_position()
+			var map_coords: Vector2i =%網格.local_to_map(local_pos)
+			%新聞內容.text=str(map_coords)
+			if map_coords.x<8 and map_coords.x>=0 and map_coords.y<8 and map_coords.y>=0:
+				generate_soldier(unit_serial_number,map_coords,chosen_soldier)
+				money-=soldier_price[chosen_soldier_name]
+				soldier_amount[chosen_soldier_name]+=1
+				update()
+				allow_buy_soldier=false
+				%左側資訊欄.visible=true
+			
 
-func _on_騎兵_pressed() -> void:
-	%選單背景.visible=false
-	#%左側資訊欄.visible=false
-
-func _on_弓箭手_pressed() -> void:
-	%選單背景.visible=false
-	#%左側資訊欄.visible=false
 
 func _on_選單背景_visibility_changed() -> void:#選單關閉時關閉按鈕跟消失
 	%關閉.visible=!%關閉.visible

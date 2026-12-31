@@ -59,7 +59,6 @@ func _on_下一回合按鈕_pressed() -> void:
 		day+=1
 		money+=money_per_day
 		%建造進度條.value+=float(100.0/lighthouse_build_time)
-		news_number=randi_range(0,5)
 		update()
 func computer_phase() -> void:
 	%左側資訊欄.visible=false

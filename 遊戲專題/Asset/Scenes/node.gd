@@ -18,7 +18,9 @@ var soldier_number =["長槍兵","騎兵","弓箭手"]
 var soldier_price:Dictionary ={"長槍兵":100,"騎兵":100,"弓箭手":100}
 var soldier_amount:Dictionary ={"長槍兵":0,"騎兵":0,"弓箭手":0}
 var money_plus:Dictionary={"城牆":1,"瞭望塔":1,"肥料":1,"增加農田數":1,"水圳":1,"軍營":1,"升級防具":1,"升級武器":1,"升級回復":1}
-
+#新聞
+var news:Array=["無新聞","暴風雨"+"\n"+"燈塔建造停一天，降低接下來三天農作產值","強風"+"\n"+"燈塔建造暫停一天","滿月"+"\n"+"怪物當回合無法行動","城主誕辰紀念日"+"\n"+"全城放假一天，燈塔暫停建造一天，當日農產值為0","豐收日"+"\n"+"當日產值提升為兩倍"]
+var news_number:int =5
 #戰鬥系統
 var unit_list: Dictionary #所有單位
 var player_phase:bool = true
@@ -57,6 +59,7 @@ func _on_下一回合按鈕_pressed() -> void:
 		day+=1
 		money+=money_per_day
 		%建造進度條.value+=float(100.0/lighthouse_build_time)
+		news_number=randi_range(0,5)
 		update()
 func computer_phase() -> void:
 	%左側資訊欄.visible=false
@@ -65,6 +68,7 @@ func update()->void:
 	%日期.text="日期:1/"+str(day)
 	%資源數量顯示.text="金錢:"+str(money)+"(+"+str(money_per_day)+")"
 	%剩餘天數.text="剩餘天數:"+str(max_day-day)
+	%新聞內容.text=news[news_number]
 	for i in 9:
 		get_node("%"+str(upgrade_number[i])).text=str(upgrade_number[i])+"\n"+"$"+str(upgrade_price[upgrade_number[i]])
 	for i in 3:
@@ -73,6 +77,7 @@ func update()->void:
 		get_node("%"+str(upgrade_number[i])+"等級").text="目前等級:"+str(upgrade_level[upgrade_number[i]])
 	for i in 3:
 		get_node("%"+str(soldier_number[i])+"等級").text="士兵數量:"+str(soldier_amount[soldier_number[i]])
+	
 func generate_soldier(id: int , grid_pos: Vector2i , picture: CompressedTexture2D) -> void:
 	var sprite = Sprite2D.new()
 	sprite.texture = picture

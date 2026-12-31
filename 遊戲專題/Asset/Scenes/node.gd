@@ -67,9 +67,9 @@ func update()->void:
 	for i in 3:
 		get_node("%"+str(soldier_number[i])).text=str(soldier_number[i])+"\n"+"$"+str(soldier_price[soldier_number[i]])
 	for i in 9:
-			get_node("%"+str(upgrade_number[i])+"等級").text="目前等級:"+str(upgrade_level[upgrade_number[i]])
+		get_node("%"+str(upgrade_number[i])+"等級").text="目前等級:"+str(upgrade_level[upgrade_number[i]])
 	for i in 3:
-			get_node("%"+str(soldier_number[i])+"等級").text="士兵數量:"+str(soldier_amount[soldier_number[i]])
+		get_node("%"+str(soldier_number[i])+"等級").text="士兵數量:"+str(soldier_amount[soldier_number[i]])
 func generate_soldier(id: int , grid_pos: Vector2i , picture: CompressedTexture2D) -> void:
 	var sprite = Sprite2D.new()
 	sprite.texture = picture
@@ -125,10 +125,10 @@ func _on_長槍兵_pressed() -> void:
 
 func _unhandled_input(event: InputEvent) -> void:
 	if event is InputEventMouseButton and event.pressed and event.button_index == MOUSE_BUTTON_LEFT:
-		# 取得滑鼠的世界座標，並轉成該 TileMapLayer 的局部座標
 		var local_pos: Vector2 = %網格.get_local_mouse_position()
 		var map_coords: Vector2i =%網格.local_to_map(local_pos)
 		%新聞內容.text=str(map_coords)
+		generate_soldier(unit_serial_number,map_coords,monster)
 
 func _on_騎兵_pressed() -> void:
 	%選單背景.visible=false

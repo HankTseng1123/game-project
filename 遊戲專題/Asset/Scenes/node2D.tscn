@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://djrard2eufan2" path="res://Asset/Scenes/node.gd" id="1_l8hfd"]
 [ext_resource type="Texture2D" uid="uid://wu6mmobijjx7" path="res://Asset/Picture/網格.svg" id="1_nvcox"]
-[ext_resource type="FontFile" uid="uid://dav5hqmtlxv4m" path="res://Asset/fonts/BoutiqueBitmap9x9_1.93/BoutiqueBitmap9x9HK_1.93.ttf" id="3_pqlq5"]
+[ext_resource type="FontFile" uid="uid://biov3yh48lyl8" path="res://Asset/fonts/BoutiqueBitmap9x9_1.93/BoutiqueBitmap9x9HK_1.93.ttf" id="3_pqlq5"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_l8hfd"]
 texture = ExtResource("1_nvcox")
@@ -99,7 +99,6 @@ autowrap_mode = 3
 
 [node name="左側資訊欄" type="VBoxContainer" parent="CanvasLayer/UI" unique_id=151171667]
 unique_name_in_owner = true
-visible = false
 layout_mode = 1
 anchors_preset = 9
 anchor_bottom = 1.0
@@ -163,6 +162,10 @@ layout_mode = 2
 size_flags_vertical = 3
 size_flags_stretch_ratio = 2.0
 text = "建造"
+
+[node name="建造進度條" type="ProgressBar" parent="CanvasLayer/UI/左側資訊欄" unique_id=2080613897]
+unique_name_in_owner = true
+layout_mode = 2
 
 [node name="下一回合按鈕" type="Button" parent="CanvasLayer/UI/左側資訊欄" unique_id=1659956256]
 custom_minimum_size = Vector2(0, 50)

@@ -10,8 +10,7 @@ var day=1
 var max_day=30
 var money=1000
 var money_per_day=1
-var lighthouse_progress=0
-var lighthouse_build_time=10
+var lighthouse_build_time=3
 var upgrade_number =["城牆","瞭望塔","肥料","增加農田數","水圳","軍營","升級防具","升級武器","升級回復"]
 var upgrade_price:Dictionary={"城牆":100,"瞭望塔":100,"肥料":100,"增加農田數":100,"水圳":100,"軍營":100,"升級防具":100,"升級武器":100,"升級回復":100}
 var upgrade_level:Dictionary={"城牆":0,"瞭望塔":0,"肥料":0,"增加農田數":0,"水圳":0,"軍營":0,"升級防具":0,"升級武器":0,"升級回復":0}
@@ -25,10 +24,10 @@ var unit_list: Dictionary #所有單位
 var player_phase:bool = true
 var unit_serial_number:int= 0 #所有單位編號變數
 var all_enemy_serial_number:Array = [] #把unit_serial_number中是enemy的編號存進陣列
+var all_soldier_serial_number:Array
 var allow_buy_soldier:bool=false
 var chosen_soldier#選擇士兵的圖片
 var chosen_soldier_name:String
-
 func _ready() -> void:
 	%左側資訊欄.visible=false
 	%右側命令選單.visible=false
@@ -57,6 +56,7 @@ func _on_下一回合按鈕_pressed() -> void:
 		%左側資訊欄.visible=true
 		day+=1
 		money+=money_per_day
+		%建造進度條.value+=float(100.0/lighthouse_build_time)
 		update()
 func computer_phase() -> void:
 	%左側資訊欄.visible=false
@@ -158,14 +158,16 @@ func _unhandled_input(event: InputEvent) -> void:
 		if allow_buy_soldier:
 			var local_pos: Vector2 = %網格.get_local_mouse_position()
 			var map_coords: Vector2i =%網格.local_to_map(local_pos)
-			%新聞內容.text=str(map_coords)
 			if map_coords.x<8 and map_coords.x>=0 and map_coords.y<8 and map_coords.y>=0:
 				generate_soldier(unit_serial_number,map_coords,chosen_soldier)
+				all_soldier_serial_number.append(unit_serial_number)
+				unit_serial_number+=1
 				money-=soldier_price[chosen_soldier_name]
 				soldier_amount[chosen_soldier_name]+=1
 				update()
 				allow_buy_soldier=false
 				%左側資訊欄.visible=true
+				%關閉.visible=false
 			
 
 
